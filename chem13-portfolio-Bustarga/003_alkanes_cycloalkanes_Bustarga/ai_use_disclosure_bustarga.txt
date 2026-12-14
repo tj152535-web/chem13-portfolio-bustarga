@@ -1,0 +1,11 @@
+AI USE DISCLOSURE
+
+CHEM 13 – Asynchronous Activity No. 3: Name It, Draw It
+
+The following tools were used in completing this activity:
+
+1. ChatGPT (OpenAI) – Used as an AI learning assistant to help identify parent chains, determine substituent positions, apply IUPAC nomenclature rules, calculate molecular formulas, and organize the naming explanations for the activity cards.
+
+2. The Alkane (https://thealkane.com/) – Used to draw bond-line structures, generate IUPAC names, and verify the structures and names through back-checking.
+
+The AI-generated explanations and answers were reviewed for accuracy and used as a reference in preparing the activity. The final portfolio and submitted work remain the responsibility of the student.
